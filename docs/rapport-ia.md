@@ -2,7 +2,7 @@
 
 ## Transparence
 
-Une assistance IA a été utilisée dans Codex pour transformer le sujet pédagogique fourni en prototype de place de marché, proposer la structure des pages et rédiger une première version du HTML, du CSS, du JavaScript et de cette documentation.
+Une assistance IA a été utilisée dans chatgbt et claude pour transformer le sujet pédagogique fourni en prototype de place de marché, proposer la structure des pages et rédiger une première version du HTML, du CSS, du JavaScript et de cette documentation.
 
 ## Prompts et itérations
 
