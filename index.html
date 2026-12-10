@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5f0">
+  <meta name="description" content="Achetez et vendez des objets de seconde main près de chez vous. Mode, high-tech, auto et moto : de belles trouvailles, une seconde vie.">
+  <title>FORSA — كل حاجة عندها فرصة ثانية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/listings-data-global.js" defer></script><script src="assets/js/loader.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="index.html" aria-label="FORSA, accueil"><span class="brand__mark" aria-hidden="true">F</span><span>FOR<span class="brand__accent">SA</span></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation"><span class="menu-toggle__icon" aria-hidden="true"></span><span class="sr-only">Ouvrir le menu</span></button>
+      <nav class="site-nav" id="navigation" aria-label="Navigation principale">
+        <a class="site-nav__link site-nav__link--active" href="index.html" aria-current="page">Accueil</a>
+        <a class="site-nav__link" href="annonces.html">Les annonces</a>
+        <a class="site-nav__link" href="panier.html">Panier <span class="cart-count" data-cart-count aria-label="Panier, 0 article">0</span></a><a class="site-nav__link" href="favoris.html">Mes favoris <span class="favorite-count" data-favorite-count aria-label="0 favori">0</span></a>
+        <a class="button button--small button--dark" href="publier.html">＋ Déposer une annonce</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Activer le mode sombre" title="Changer de thème"><span aria-hidden="true">☾</span></button>
+    </div>
+  </header>
+  <main id="contenu">
+    <section class="hero wrap">
+      <div class="hero__copy">
+        <p class="eyebrow"><span class="eyebrow__dot"></span> LE BONHEUR DE TROUVER, LE PLAISIR DE REVENDRE</p>
+        <h1 lang="ar" dir="rtl">كل حاجة عندها فرصة ثانية…<br>وفرصتك تلقاها في <em dir="ltr">FORSA!</em></h1>
+        <p class="hero__text">La petite veste que tu cherchais. Le vélo du week-end. La console de tes rêves. Trouve ta prochaine histoire ici.</p>
+        <form class="search-bar" action="annonces.html" method="get" role="search">
+          <label class="sr-only" for="recherche-accueil">Que cherchez-vous ?</label>
+          <svg class="search-bar__icon" aria-hidden="true" viewBox="0 0 24 24" fill="none"><circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <input id="recherche-accueil" name="q" type="search" placeholder="Un vélo, une veste, un coup de cœur…">
+          <button class="button button--primary" type="submit">Rechercher <span aria-hidden="true">→</span></button>
+        </form>
+        <div class="hero__trust"><div class="avatar-stack" aria-hidden="true"><span>👩🏽</span><span>👨🏻</span><span>👩🏾</span></div><p><strong>1 200+</strong> belles histoires ont déjà commencé</p></div>
+      </div>
+      <div class="hero__visual">
+        <div class="hero__image-frame"><img src="assets/images/forsa-home-hero.png" alt="Visuel FORSA en arabe : une seconde chance pour chaque objet" fetchpriority="high"></div>
+      </div>
+    </section>
+
+    <section class="category-section wrap" aria-labelledby="categories-title">
+      <div class="section-heading"><div><p class="eyebrow">À CHACUN SA TROUVAILLE</p><h2 id="categories-title">On explore ?</h2></div><a class="text-link" href="annonces.html">Tout voir <span aria-hidden="true">→</span></a></div>
+      <div class="category-grid">
+        <a class="category-card category-card--fashion" href="annonces.html?categorie=mode"><span class="category-card__icon" aria-hidden="true">✳</span><span class="category-card__name">Mode</span><span class="category-card__meta">Vestiaire bis</span><span class="category-card__arrow" aria-hidden="true">↗</span></a>
+        <a class="category-card category-card--tech" href="annonces.html?categorie=high-tech"><span class="category-card__icon" aria-hidden="true">⌁</span><span class="category-card__name">High-tech</span><span class="category-card__meta">Tech qui tourne</span><span class="category-card__arrow" aria-hidden="true">↗</span></a>
+        <a class="category-card category-card--auto" href="annonces.html?categorie=auto-moto"><span class="category-card__icon" aria-hidden="true">↗</span><span class="category-card__name">Auto & moto</span><span class="category-card__meta">Prêts à reprendre la route</span><span class="category-card__arrow" aria-hidden="true">↗</span></a>
+        <a class="category-card category-card--home" href="annonces.html?categorie=maison"><span class="category-card__icon" aria-hidden="true">⌂</span><span class="category-card__name">Maison</span><span class="category-card__meta">Un chez-soi qui change</span><span class="category-card__arrow" aria-hidden="true">↗</span></a>
+        <a class="category-card category-card--books" href="annonces.html?categorie=livres"><span class="category-card__icon" aria-hidden="true">▤</span><span class="category-card__name">Livres</span><span class="category-card__meta">De belles histoires</span><span class="category-card__arrow" aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="featured-section" aria-labelledby="featured-title"><div class="wrap">
+      <div class="section-heading"><div><p class="eyebrow">FRAÎCHEMENT AJOUTÉS</p><h2 id="featured-title">Les petits nouveaux</h2></div><a class="text-link" href="annonces.html">Voir toutes les annonces <span aria-hidden="true">→</span></a></div>
+      <div class="product-grid product-grid--featured">
+        <article class="product-card"><a class="product-card__image" href="annonce.html?id=veste-jean"><img src="https://images.unsplash.com/photo-1543076447-215ad9ba6923?auto=format&fit=crop&w=700&q=78" srcset="https://images.unsplash.com/photo-1543076447-215ad9ba6923?auto=format&fit=crop&w=420&q=78 420w, https://images.unsplash.com/photo-1543076447-215ad9ba6923?auto=format&fit=crop&w=900&q=78 900w" sizes="(min-width: 64rem) 22vw, (min-width: 42rem) 30vw, 48vw" alt="Veste en jean vintage sur cintre" loading="lazy"><span class="badge badge--condition">Très bon état</span></a><button class="favorite-button" type="button" data-favorite="veste-jean" aria-label="Ajouter Veste en jean vintage aux favoris" aria-pressed="false">♡</button><div class="product-card__body"><p class="product-card__category">Mode <span>·</span> M</p><h3><a href="annonce.html?id=veste-jean">Veste en jean vintage</a></h3><div class="product-card__bottom"><span class="product-card__price">85 DT</span><span class="product-card__location">↗ Tunis</span></div></div></article>
+        <article class="product-card"><a class="product-card__image" href="annonce.html?id=casque-audio"><img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=700&q=78" srcset="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=420&q=78 420w, https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=78 900w" sizes="(min-width: 64rem) 22vw, (min-width: 42rem) 30vw, 48vw" alt="Casque audio rouge avec son étui" loading="lazy"><span class="badge badge--condition">Comme neuf</span></a><button class="favorite-button" type="button" data-favorite="casque-audio" aria-label="Ajouter Casque audio sans fil aux favoris" aria-pressed="false">♡</button><div class="product-card__body"><p class="product-card__category">High-tech <span>·</span> Audio</p><h3><a href="annonce.html?id=casque-audio">Casque audio sans fil</a></h3><div class="product-card__bottom"><span class="product-card__price">120 DT</span><span class="product-card__location">↗ Sousse</span></div></div></article>
+        <article class="product-card"><a class="product-card__image" href="annonce.html?id=scooter-urbain"><img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=700&q=78" srcset="https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=420&q=78 420w, https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=900&q=78 900w" sizes="(min-width: 64rem) 22vw, (min-width: 42rem) 30vw, 48vw" alt="Moto garée en ville" loading="lazy"><span class="badge badge--condition">Bon état</span></a><button class="favorite-button" type="button" data-favorite="scooter-urbain" aria-label="Ajouter Scooter urbain 125 cm³ aux favoris" aria-pressed="false">♡</button><div class="product-card__body"><p class="product-card__category">Auto & moto <span>·</span> 125 cm³</p><h3><a href="annonce.html?id=scooter-urbain">Scooter urbain 125 cm³</a></h3><div class="product-card__bottom"><span class="product-card__price">6 500 DT</span><span class="product-card__location">↗ Tunis</span></div></div></article>
+        <article class="product-card"><a class="product-card__image" href="annonce.html?id=fauteuil-rotin"><img src="https://images.unsplash.com/photo-1598300056393-4aac492f4344?auto=format&fit=crop&w=700&q=78" srcset="https://images.unsplash.com/photo-1598300056393-4aac492f4344?auto=format&fit=crop&w=420&q=78 420w, https://images.unsplash.com/photo-1598300056393-4aac492f4344?auto=format&fit=crop&w=900&q=78 900w" sizes="(min-width: 64rem) 22vw, (min-width: 42rem) 30vw, 48vw" alt="Fauteuil en rotin vintage" loading="lazy"><span class="badge badge--condition">Très bon état</span></a><button class="favorite-button" type="button" data-favorite="fauteuil-rotin" aria-label="Ajouter Fauteuil en rotin aux favoris" aria-pressed="false">♡</button><div class="product-card__body"><p class="product-card__category">Maison <span>·</span> Déco</p><h3><a href="annonce.html?id=fauteuil-rotin">Fauteuil en rotin</a></h3><div class="product-card__bottom"><span class="product-card__price">240 DT</span><span class="product-card__location">↗ Nabeul</span></div></div></article>
+      </div>
+    </div></section>
+
+    <section class="sell-banner wrap"><div class="sell-banner__shape" aria-hidden="true">↗</div><div><p class="eyebrow">ET SI TU FAISAIS DE LA PLACE ?</p><h2>Ce qui ne te sert plus<br>fera le bonheur de quelqu'un.</h2><p>Une photo, quelques mots et c'est parti. Ta prochaine bonne action tient en trois minutes.</p><a class="button button--dark" href="publier.html">Je dépose une annonce <span aria-hidden="true">→</span></a></div><div class="sell-banner__stamp" aria-label="Facile, rapide, gratuit"><span>FACILE</span><span>RAPIDE</span><span>GRATUIT</span></div></section>
+    <section class="about-strip wrap"><p>Une place de marché de proximité, pensée pour <strong>faire circuler les bonnes choses.</strong></p><a class="text-link" href="a-propos.html">Notre idée <span aria-hidden="true">→</span></a></section>
+  </main>
+  <footer class="site-footer"><div class="wrap site-footer__inner"><a class="brand brand--footer" href="index.html"><span class="brand__mark" aria-hidden="true">F</span><span>FOR<span class="brand__accent">SA</span></span></a><p>Les bonnes trouvailles méritent une seconde chance.</p><nav aria-label="Navigation de pied de page"><a href="annonces.html">Annonces</a><a href="publier.html">Vendre</a><a href="a-propos.html">À propos</a></nav><small>© 2026 FORSA · Projet pédagogique</small></div></footer>
+</body>
+</html>
